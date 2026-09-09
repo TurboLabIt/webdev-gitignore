@@ -1,17 +1,17 @@
 ### .gitignore_strapi by https://github.com/TurboLabIt/webdev-gitignore ###
 ##########################################################################
-  /.env
-  /.tmp/
-  /.strapi/
-  /.strapi-updater.json
-  /.strapi-cloud.json
-  /dist/
-  /build/
-  /exports/
-  /license.txt
-  /public/uploads/*
-  !/public/uploads/.gitkeep
-  *.sqlite
-  *.sqlite3
-  .tsbuildinfo
-  .eslintcache
+/.env
+/.tmp/
+/.strapi/
+/.strapi-updater.json
+/.strapi-cloud.json
+/dist/
+/build/
+/exports/
+/license.txt
+/public/uploads/*
+!/public/uploads/.gitkeep
+*.sqlite
+*.sqlite3
+.tsbuildinfo
+.eslintcache
