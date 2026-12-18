@@ -1,7 +1,25 @@
 ### PrestaShop webdev-gitignore by https://github.com/TurboLabIt/webdev-gitignore ###
 #####################################################################################
 
-/public/vendor/
+# Ignore the whole PrestaShop #
+###############################
+# app/config/parameters.php holds the database password!
+/public/*
+
+# Allow my theme(s) #
+#####################
+!/public/themes/
+/public/themes/*
+!/public/themes/my-app/
+/public/themes/my-app/assets/cache/
+
+# Allow my module(s) #
+######################
+# no dashes here: the name of a module is also the name of its PHP class
+!/public/modules/
 /public/modules/*
-/public/admin-*/autoupgrade/
-/public/*sitemap.xml
+!/public/modules/myapp*/
+
+# Allow the overrides #
+#######################
+!/public/override/
