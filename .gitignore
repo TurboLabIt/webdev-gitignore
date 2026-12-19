@@ -11,6 +11,9 @@ nbproject
 .vscode
 .run
 .cursor
+# vim's swap files: a copy of the file being edited, secrets included
+*.swp
+*.swo
 
 
 ## Logs
